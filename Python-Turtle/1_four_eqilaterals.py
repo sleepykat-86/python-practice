@@ -22,3 +22,11 @@ for i in range(0, 100, 25):
         f.left(120)
 
 
+# better solution:
+
+#side_length = 90
+#for i in range(4):
+#    for j in range(3):
+#        f.forward(side_length)
+#        f.left(120)
+#    side_length += 10

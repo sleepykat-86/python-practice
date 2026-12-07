@@ -28,3 +28,9 @@ f.left(30)
 for i in range(6):
     f.forward(150)
     f.left(60)
+
+# better solution
+#
+#for i in range(6):
+#    f.forward(200)
+#    f.left(60)

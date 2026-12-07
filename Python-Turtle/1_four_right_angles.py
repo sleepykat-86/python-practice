@@ -41,3 +41,27 @@ for i in range(4):
     f.goto(0 + add_x, 0 + add_y)
     f.setheading(0)
     f.pendown()
+
+
+# better solution:
+#
+#colors = ['green', 'red', 'orange', 'purple']
+#
+#for color in colors:
+#    t.pencolor(color)
+#    
+#    f.forward(200)
+#    f.left(90)
+#    f.forward(200)
+#    f.left(135) #exterior angle
+#    f.forward(282.84) #hypotenous
+#    f.setheading(0) #points the turtle east
+#    
+#    current_x_pos = t.xcor()
+#    current_y_pos = t.ycor()
+#    
+#    f.penup()
+#    f.goto(current_x_pos - 20, current_y_pos + 20)
+#    f.pendown()
+    
+    
