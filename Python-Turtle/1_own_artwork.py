@@ -39,5 +39,3 @@ for i in range(6):
     k.goto(0, 0)
     
     k.end_fill()
-
-k.penup()
