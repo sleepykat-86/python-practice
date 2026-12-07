@@ -15,6 +15,7 @@ root.attributes("-topmost", True)            # keep it in front
 # --- Enter your code here ---
 
 k = turtle.Turtle()
+k.shape('turtle')
 
 k.pencolor('blue')
 k.fillcolor('blue')
